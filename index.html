@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Osla IT, administrateur système indépendant</title>
+<meta name="description" content="Thomas Osla, administrateur système indépendant. Serveurs, sauvegardes, réseau, messagerie et sécurité pour les petites entreprises.">
+<!-- À RETIRER À L'OUVERTURE : empêche l'indexation par les moteurs de recherche -->
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="panel.js" type="module"></script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<!-- À RETIRER À L'OUVERTURE -->
+<div class="notice"><p class="wrap">Osla IT est en cours de création et n’accepte pas encore de missions.</p></div>
+<header class="wrap top">
+  <a class="brand" href="index.html">Osla IT</a>
+  <nav aria-label="Navigation principale"><ul>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#methode">Méthode</a></li>
+    <li><a href="#apropos">À propos</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul></nav>
+</header>
+<main id="contenu">
+<div class="wrap hero">
+  <h1>Votre informatique a besoin d’un administrateur</h1>
+  <p class="lead">Thomas Osla, administrateur système indépendant. J’installe, je surveille et je dépanne les serveurs, les réseaux et les comptes des petites entreprises qui n’ont pas de service informatique.</p>
+  <p class="ask" id="ask">Qu’est-ce qui vous amène ?</p>
+  <div class="panel">
+    <div class="ports">
+      <ul aria-labelledby="ask">
+        <li><button type="button" data-to="sauvegarde">Je ne sais pas si nos sauvegardes marchent<span class="jack"></span></button></li>
+        <li><button type="button" data-to="reseau">Le Wi-Fi coupe en pleine réunion<span class="jack"></span></button></li>
+        <li><button type="button" data-to="messagerie">Nos e-mails arrivent en indésirables<span class="jack"></span></button></li>
+        <li><button type="button" data-to="serveurs">Plus personne n’ose toucher au serveur<span class="jack"></span></button></li>
+        <li><button type="button" data-to="securite">Un ancien salarié a encore ses accès<span class="jack"></span></button></li>
+      </ul>
+      <ul aria-hidden="true">
+        <li class="service" data-service="serveurs"><span class="jack"></span>Serveurs</li>
+        <li class="service" data-service="messagerie"><span class="jack"></span>Messagerie</li>
+        <li class="service" data-service="sauvegarde"><span class="jack"></span>Sauvegardes</li>
+        <li class="service" data-service="securite"><span class="jack"></span>Sécurité</li>
+        <li class="service" data-service="reseau"><span class="jack"></span>Réseau</li>
+      </ul>
+    </div>
+    <div class="answers" aria-live="polite">
+      <span class="jack"></span>
+      <p data-answer="sauvegarde"><strong>Sauvegardes.</strong> On restaure un fichier, puis une machine entière, et on chronomètre. Si la restauration échoue, on corrige la sauvegarde avant qu’elle ne serve pour de vrai.</p>
+      <p data-answer="reseau"><strong>Réseau.</strong> Je mesure la couverture et le débit sur place, puis je cherche la cause : borne mal placée, canal saturé, câble ou box. Changer le matériel n’est pas toujours nécessaire.</p>
+      <p data-answer="messagerie"><strong>Messagerie.</strong> Le plus souvent, il manque des réglages au nom de domaine (SPF, DKIM, DMARC). Je les vérifie, je les corrige et je contrôle que vos messages arrivent.</p>
+      <p data-answer="serveurs"><strong>Serveurs.</strong> Je commence par comprendre et documenter ce qui tourne, sans rien modifier. Ensuite viennent les mises à jour, avec un retour arrière prévu.</p>
+      <p data-answer="securite"><strong>Sécurité.</strong> On dresse la liste des comptes et des accès, on ferme ceux qui ne servent plus, et on écrit la procédure à suivre au prochain départ.</p>
+    </div>
+    <svg class="cable" aria-hidden="true"><path pathLength="1"/><rect width="18" height="13" rx="2"/><rect width="18" height="13" rx="2"/></svg>
+  </div>
+</div>
+
+<section class="light" id="services"><div class="wrap">
+  <h2>Ce que je prends en charge</h2>
+  <ul class="services">
+    <li><h3>Serveurs</h3><p>Installation, mises à jour et supervision de serveurs Linux et Windows, dans vos locaux ou chez un hébergeur. Migration quand le matériel ou le système arrive en fin de vie.</p></li>
+    <li><h3>Sauvegardes</h3><p>Copies automatiques, dont une hors de vos locaux, et tests de restauration réguliers. Vous savez ce qui est sauvegardé et en combien de temps vous pouvez repartir.</p></li>
+    <li><h3>Réseau</h3><p>Câblage, Wi-Fi, pare-feu et accès à distance pour le télétravail. Le réseau des visiteurs reste séparé du vôtre.</p></li>
+    <li><h3>Messagerie et comptes</h3><p>Mise en place ou reprise de Microsoft 365 et Google Workspace, noms de domaine, arrivées et départs de salariés.</p></li>
+    <li><h3>Sécurité</h3><p>Double authentification, gestion des mots de passe, droits d’accès et correctifs. Les mesures de base, appliquées partout et vérifiées.</p></li>
+  </ul>
+</div></section>
+
+<section id="methode"><div class="wrap">
+  <h2>Comment se passe une mission</h2>
+  <ol class="steps">
+    <li><h3>Un premier échange</h3><p>Vous décrivez le problème ou le projet avec vos mots. Si je ne suis pas la bonne personne, je vous le dis.</p></li>
+    <li><h3>Un état des lieux</h3><p>Je regarde ce qui existe : machines, comptes, contrats, sauvegardes. Vous recevez un compte rendu lisible.</p></li>
+    <li><h3>Un devis détaillé</h3><p>Chaque tâche est listée, avec ce qui est urgent et ce qui peut attendre. Rien ne démarre sans votre accord.</p></li>
+    <li><h3>L’intervention et sa documentation</h3><p>Les changements sont notés et les accès vous sont remis. Un autre prestataire doit pouvoir prendre la suite.</p></li>
+  </ol>
+</div></section>
+
+<section class="light" id="apropos"><div class="wrap about">
+  <h2>Un seul interlocuteur</h2>
+  <div>
+    <p>Je m’appelle Thomas Osla et je crée Osla IT pour travailler directement avec les petites structures. La personne qui répond à vos questions est celle qui intervient sur vos machines.</p>
+    <p>Je préfère les outils éprouvés, les explications sans jargon et les installations que l’on peut reprendre sans moi. Vos mots de passe, vos noms de domaine et vos données restent à votre nom.</p>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <h2>Me contacter</h2>
+  <!-- À COMPLÉTER : remplacer ce paragraphe par <p><a href="mailto:ADRESSE" style="color:#fff">ADRESSE</a></p> -->
+  <p>L’adresse e-mail professionnelle sera publiée ici à l’ouverture d’Osla IT.</p>
+  <p>Pour préparer un premier échange, ces informations aident :</p>
+  <ul>
+    <li>le nombre de postes et de personnes concernées</li>
+    <li>ce qui ne fonctionne pas, et depuis quand</li>
+    <li>le nom de votre prestataire ou hébergeur actuel, s’il y en a un</li>
+  </ul>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Osla IT, Thomas Osla</span><a href="mentions-legales.html">Mentions légales et confidentialité</a></div></footer>
+</body>
+</html>
